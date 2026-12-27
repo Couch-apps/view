@@ -1,9 +1,9 @@
 {
  "version": "1.9.1",
- "build": 1,
- "lib": "https://raw.githubusercontent.com/Couch-apps/view/main/roku/view-roku-1.9.1-1.zip",
- "sha256": "c2425833bb47f66ef7aec78901dc5502e4ef77cde06e9a8438d6646cc7c2ef74",
+ "build": 2,
+ "lib": "https://raw.githubusercontent.com/Couch-apps/view/main/roku/view-roku-1.9.1-2.zip",
+ "sha256": "0b066e2862e16529917a64afe6a97460860d00021abfa94e3b989b2ffd977990",
  "notes": [
-  "View for Roku, with Live TV and your own IPTV lists."
+  "An Update line at the end of the menu."
  ]
 }
