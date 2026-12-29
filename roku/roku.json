@@ -1,9 +1,9 @@
 {
- "version": "1.9.1",
- "build": 2,
- "lib": "https://raw.githubusercontent.com/Couch-apps/view/main/roku/view-roku-1.9.1-2.zip",
- "sha256": "0b066e2862e16529917a64afe6a97460860d00021abfa94e3b989b2ffd977990",
+ "version": "1.9.2",
+ "build": 1,
+ "lib": "https://raw.githubusercontent.com/Couch-apps/view/main/roku/view-roku-1.9.2-1.zip",
+ "sha256": "5bd17bc5ac7a2b036fd47430910595f3c1ba4616134a87b8a5bdc7a8fc72ef4e",
  "notes": [
-  "An Update line at the end of the menu."
+  "A new look: View has a new red tile. To see it, add View to the Roku again."
  ]
 }
